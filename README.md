@@ -1,5 +1,7 @@
 # Olist Delivery Delay Review
 
+[Open the public dashboard](https://olist-delivery-delay-review.buddha752.chatgpt.site)
+
 An e-commerce operations portfolio project that compares a CatBoost ranking with
 a shortest-promised-window rule. The dashboard shows how many historically late
 orders each method would have surfaced under the same review limit.
